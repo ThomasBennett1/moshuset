@@ -48,6 +48,7 @@
 .nav-link {
     position: relative;
     padding-bottom: 4px;
+    top: 4px;
 }
 
 .nav-link::after {
@@ -76,4 +77,22 @@
 
 .scrollbar-hide::-webkit-scrollbar {
     display: none;
+}
+
+/* Sticky header adjustment for WordPress admin bar */
+
+body.admin-bar header {
+    top: 32px;
+}
+
+@media (max-width: 782px) {
+    body.admin-bar header {
+        top: 46px;
+    }
+}
+
+@media (max-width: 600px) {
+    body.admin-bar header {
+        top: 0;
+    }
 }

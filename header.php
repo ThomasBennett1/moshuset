@@ -10,7 +10,7 @@
 <body <?php body_class(); ?>>
 <?php wp_body_open(); ?>
 
-<header class="relative z-50 bg-beige">
+<header class="relative z-50 bg-beige sticky top-0 z-50">
 <nav class="flex items-center justify-between px-[5%] py-4">
 
         <!-- Logo -->
