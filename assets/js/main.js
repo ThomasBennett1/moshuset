@@ -150,3 +150,40 @@ if (reviewCarousel && reviewDots.length) {
     });
 
 }
+
+// Product colour selector
+
+const productImage = document.querySelector("#product-image");
+const colourSwatches = document.querySelectorAll(".colour-swatch");
+const selectedColour = document.querySelector("#selected-colour");
+
+if (productImage && selectedColour && colourSwatches.length) {
+
+    colourSwatches.forEach((swatch) => {
+
+        swatch.addEventListener("click", () => {
+
+            // Change the main product image
+            productImage.removeAttribute("srcset");
+            productImage.removeAttribute("sizes");
+            productImage.src = swatch.dataset.image;
+            productImage.alt = swatch.dataset.name;
+
+            // Display the selected colour name
+            selectedColour.textContent = swatch.dataset.name;
+
+            // Remove previous selection
+            colourSwatches.forEach((item) => {
+                item.classList.remove("ring-2", "ring-moss-green", "ring-offset-2");
+                item.setAttribute("aria-pressed", "false");
+            });
+
+            // Highlight the selected colour
+            swatch.classList.add("ring-2", "ring-moss-green", "ring-offset-2");
+            swatch.setAttribute("aria-pressed", "true");
+
+        });
+
+    });
+
+}
