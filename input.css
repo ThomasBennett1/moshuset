@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+/* Local fonts */
+
+@font-face {
+    font-family: "DM Sans";
+    src: url("./assets/fonts/DMSans-VariableFont_opsz,wght.ttf") format("truetype");
+    font-weight: 100 1000;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Cormorant Garamond";
+    src: url("./assets/fonts/CormorantGaramond-VariableFont_wght.ttf") format("truetype");
+    font-weight: 300 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Design system */
+
+@theme {
+    --font-sans: "DM Sans", sans-serif;
+    --font-serif: "Cormorant Garamond", serif;
+
+    --color-moss-green: #242815;
+    --color-forest-green: #222D1D;
+    --color-beige: #D4C8B5;
+    --color-cream: #EBE2D4;
+    --color-light-green: #D3DEB9;
+}
+
+/* Global styling */
+
+@layer base {
+    body {
+        @apply font-sans;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        @apply font-serif;
+    }
+}
+
+/* Navigation hover and active state */
+
+.nav-link {
+    position: relative;
+    padding-bottom: 4px;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #222D1D;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.25s ease;
+}
+
+.nav-link:hover::after,
+.nav-link:focus-visible::after,
+.nav-link.active::after {
+    transform: scaleX(1);
+}
+
+/* Hide carousel scrollbar */
+.scrollbar-hide {
+    scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
