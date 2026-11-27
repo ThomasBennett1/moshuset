@@ -1,43 +1,64 @@
+
 <?php get_header(); ?>
+
+<?php
+// Retrieve the correct category URL from WordPress
+function moshuset_category_url($slug) {
+
+    $term = get_term_by('slug', $slug, 'produkt_kategori');
+
+    if ($term) {
+
+        $url = get_term_link($term);
+
+        if (!is_wp_error($url)) {
+            return $url;
+        }
+
+    }
+
+    return home_url('/produkter/');
+}
+?>
 
 <main>
 
     <!-- Products hero -->
-<section
-    class="bg-forest-green bg-cover bg-center px-[7%] py-7 lg:py-8"
-    style="background-image: url('<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/faq-bg.png');"
->
+    <section
+        class="bg-forest-green bg-cover bg-center px-[7%] py-7 lg:py-8"
+        style="background-image: url('<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/faq-bg.png');"
+    >
 
-    <div class="grid grid-cols-1 lg:grid-cols-2 items-center gap-5 lg:gap-16">
+        <div class="grid grid-cols-1 lg:grid-cols-2 items-center gap-5 lg:gap-16">
 
-        <!-- Heading -->
-        <div>
+            <!-- Heading -->
+            <div>
 
-            <p class="text-light-green text-sm lg:text-base font-bold uppercase mb-3">
-                Vores produkter
-            </p>
+                <p class="text-light-green text-sm lg:text-base font-bold uppercase mb-3">
+                    Vores produkter
+                </p>
 
-            <h1 class="text-white text-4xl md:text-5xl lg:text-5xl font-bold leading-tight">
-                Skab noget unikt<br>
-                med <span class="text-light-green">naturen.</span>
-            </h1>
+                <h1 class="text-white text-4xl md:text-5xl lg:text-5xl font-bold leading-tight">
+                    Skab noget unikt<br>
+                    med <span class="text-light-green">naturen.</span>
+                </h1>
+
+            </div>
+
+            <!-- Description -->
+            <div>
+
+                <p class="font-serif text-white text-lg lg:text-xl leading-relaxed">
+                    Udforsk vores udvalg af præserveret mos, kreative materialer
+                    og unikke dekorationer. Uanset om du vil skabe dit eget projekt
+                    eller finde en færdiglavet løsning, har vi noget for enhver smag.
+                </p>
+
+            </div>
 
         </div>
 
-     <!-- Description -->
-<div>
-
-<p class="font-serif text-white text-lg lg:text-xl leading-relaxed">
-    Udforsk vores udvalg af præserveret mos, kreative materialer
-    og unikke dekorationer. Uanset om du vil skabe dit eget projekt
-    eller finde en færdiglavet løsning, har vi noget for enhver smag.
-</p>
-
-</div>
-
-    </div>
-
-</section>
+    </section>
 
 
     <!-- Product categories -->
@@ -74,7 +95,7 @@
                 <div class="flex justify-center">
 
                     <a
-                        href="<?php echo esc_url(home_url('/produkter/rensdyrmos/')); ?>"
+                        href="<?php echo esc_url(moshuset_category_url('rensdyrmos')); ?>"
                         class="w-full sm:w-auto bg-moss-green text-white text-center font-semibold rounded-lg px-12 py-4 hover:bg-forest-green transition-colors duration-300"
                     >
                         Se rensdyrmos →
@@ -117,7 +138,7 @@
                     </p>
 
                     <a
-                        href="<?php echo esc_url(home_url('/produkter/ball-mos/')); ?>"
+                        href="<?php echo esc_url(moshuset_category_url('ball-mos')); ?>"
                         class="text-moss-green text-sm lg:text-base font-bold underline underline-offset-4 hover:opacity-70 transition-opacity"
                     >
                         Se ball mos →
@@ -154,7 +175,7 @@
                     </p>
 
                     <a
-                        href="<?php echo esc_url(home_url('/produkter/flat-mos/')); ?>"
+                        href="<?php echo esc_url(moshuset_category_url('flat-mos')); ?>"
                         class="text-moss-green text-sm lg:text-base font-bold underline underline-offset-4 hover:opacity-70 transition-opacity"
                     >
                         Se flat mos →
@@ -192,7 +213,7 @@
                     </p>
 
                     <a
-                        href="<?php echo esc_url(home_url('/produkter/andre-ting/')); ?>"
+                        href="<?php echo esc_url(moshuset_category_url('andre-ting')); ?>"
                         class="text-moss-green text-sm lg:text-base font-bold underline underline-offset-4 hover:opacity-70 transition-opacity"
                     >
                         Se hvad vi har →
@@ -229,7 +250,7 @@
                     </p>
 
                     <a
-                        href="<?php echo esc_url(home_url('/produkter/rammer/')); ?>"
+                        href="<?php echo esc_url(moshuset_category_url('rammer')); ?>"
                         class="text-moss-green text-sm lg:text-base font-bold underline underline-offset-4 hover:opacity-70 transition-opacity"
                     >
                         Se rammer →
@@ -266,7 +287,7 @@
                     </p>
 
                     <a
-                        href="<?php echo esc_url(home_url('/produkter/faerdige-dekorationer/')); ?>"
+                        href="<?php echo esc_url(moshuset_category_url('faerdige-dekorationer')); ?>"
                         class="text-moss-green text-sm lg:text-base font-bold underline underline-offset-4 hover:opacity-70 transition-opacity"
                     >
                         Se færdige dekorationer →
@@ -304,7 +325,7 @@
                     </p>
 
                     <a
-                        href="<?php echo esc_url(home_url('/produkter/diy-kits/')); ?>"
+                        href="<?php echo esc_url(moshuset_category_url('diy-kits')); ?>"
                         class="text-moss-green text-sm lg:text-base font-bold underline underline-offset-4 hover:opacity-70 transition-opacity"
                     >
                         Se DIY-kits →
@@ -313,7 +334,6 @@
                 </div>
 
             </article>
-
 
         </div>
 
