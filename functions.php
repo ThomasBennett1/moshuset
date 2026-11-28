@@ -44,6 +44,19 @@ function moshuset_enqueue_scripts() {
 
     }
 
+    // Gallery lightbox JavaScript
+    if (is_tax('galleri_kategori')) {
+
+        wp_enqueue_script(
+            'moshuset-gallery',
+            get_template_directory_uri() . '/assets/js/gallery.js',
+            array(),
+            filemtime(get_template_directory() . '/assets/js/gallery.js'),
+            true
+        );
+
+    }
+
 }
 
 add_action('wp_enqueue_scripts', 'moshuset_enqueue_scripts');
