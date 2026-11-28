@@ -7,6 +7,7 @@ function moshuset_setup() {
 
 add_action('after_setup_theme', 'moshuset_setup');
 
+
 function moshuset_enqueue_styles() {
     wp_enqueue_style(
         'moshuset-tailwind',
@@ -18,7 +19,10 @@ function moshuset_enqueue_styles() {
 
 add_action('wp_enqueue_scripts', 'moshuset_enqueue_styles');
 
+
 function moshuset_enqueue_scripts() {
+
+    // Main JavaScript
     wp_enqueue_script(
         'moshuset-main',
         get_template_directory_uri() . '/assets/js/main.js',
@@ -26,6 +30,20 @@ function moshuset_enqueue_scripts() {
         filemtime(get_template_directory() . '/assets/js/main.js'),
         true
     );
+
+    // Event calendar JavaScript
+    if (is_page('workshops')) {
+
+        wp_enqueue_script(
+            'moshuset-calendar',
+            get_template_directory_uri() . '/assets/js/calendar.js',
+            array(),
+            filemtime(get_template_directory() . '/assets/js/calendar.js'),
+            true
+        );
+
+    }
+
 }
 
 add_action('wp_enqueue_scripts', 'moshuset_enqueue_scripts');
