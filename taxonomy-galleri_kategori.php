@@ -314,4 +314,4 @@ $gallery_query = new WP_Query([
 
 </main>
 
-<?php get_footer(); ?>
+<?php get_footer(); ?> 

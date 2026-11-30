@@ -6,6 +6,11 @@ $farver = get_field('farver');
 $har_varianter = get_field('har_storrelsesvarianter');
 $storrelser = get_field('storrelser') ?: [];
 
+// Weight variants
+$har_vaegtvarianter = get_field('har_vaegtvarianter');
+$pris_100g = get_field('pris_100g');
+$pris_500g = get_field('pris_500g');
+
 // Check if the product is a finished decoration
 $er_faerdig_dekoration = has_term(
     'faerdige-dekorationer',
@@ -42,6 +47,7 @@ if ($har_varianter) {
                     'image' => $image
                 ];
             }
+
         }
 
         $varianter[$size] = [
@@ -51,7 +57,9 @@ if ($har_varianter) {
             'maengdepris' => get_field($size . '_maengdepris'),
             'farver' => $colours
         ];
+
     }
+
 }
 
 $har_varianter = $har_varianter && !empty($varianter);
@@ -261,6 +269,59 @@ $heading = is_singular('produkt') ? 'h1' : 'h2';
                 </div>
 
 
+            <?php elseif ($har_vaegtvarianter) : ?>
+
+                <!-- Weight variant pricing -->
+                <div class="grid grid-cols-2 border-y border-moss-green/20 py-6">
+
+                    <!-- 100 g bag -->
+                    <div class="pr-5 lg:pr-8">
+
+                        <p class="text-sm lg:text-base font-medium mb-2">
+                            100 g · Pose
+                        </p>
+
+                        <p class="font-serif text-3xl lg:text-4xl font-bold text-moss-green">
+
+                            <?php
+                            echo is_numeric($pris_100g)
+                                ? esc_html(number_format_i18n(
+                                    (float) $pris_100g,
+                                    (float) $pris_100g == (int) $pris_100g ? 0 : 2
+                                ) . ' kr.')
+                                : 'Pris på forespørgsel';
+                            ?>
+
+                        </p>
+
+                    </div>
+
+
+                    <!-- 500 g box -->
+                    <div class="pl-5 lg:pl-8 border-l border-moss-green/20">
+
+                        <p class="text-sm lg:text-base font-medium mb-2">
+                            500 g · Kasse
+                        </p>
+
+                        <p class="font-serif text-3xl lg:text-4xl font-bold text-moss-green">
+
+                            <?php
+                            echo is_numeric($pris_500g)
+                                ? esc_html(number_format_i18n(
+                                    (float) $pris_500g,
+                                    (float) $pris_500g == (int) $pris_500g ? 0 : 2
+                                ) . ' kr.')
+                                : 'Pris på forespørgsel';
+                            ?>
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
             <?php else : ?>
 
                 <!-- Standard price and contents -->
@@ -288,6 +349,7 @@ $heading = is_singular('produkt') ? 'h1' : 'h2';
 
                                     <path d="M21.3 8.7 8.7 21.3a2.4 2.4 0 0 1-3.4 0l-2.6-2.6a2.4 2.4 0 0 1 0-3.4L15.3 2.7a2.4 2.4 0 0 1 3.4 0l2.6 2.6a2.4 2.4 0 0 1 0 3.4Z"/>
                                     <path d="m7.5 10.5 2 2"/>
+                                    <path d="m2 8 2 2" opacity="0"/>
                                     <path d="m10.5 7.5 2 2"/>
                                     <path d="m13.5 4.5 2 2"/>
                                     <path d="m4.5 13.5 2 2"/>
