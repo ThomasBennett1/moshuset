@@ -3,34 +3,32 @@
 <main>
 
     <!-- Contact hero -->
-    <section
-        class="bg-forest-green bg-cover bg-center text-white px-[8.5%] py-10 lg:py-14"
-        style="background-image: url('<?php echo esc_url(get_template_directory_uri() . '/assets/images/faq-bg.png'); ?>');"
-    >
+<section
+    class="bg-forest-green bg-cover bg-center text-white px-[9%] py-7 lg:py-6"
+    style="background-image: url('<?php echo esc_url(get_template_directory_uri() . '/assets/images/faq-bg.png'); ?>');"
+>
 
-        <div class="max-w-[1400px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-20 items-center">
+    <div class="max-w-[1400px] mx-auto grid grid-cols-1 lg:grid-cols-2 items-center gap-5 lg:gap-16">
 
-            <div>
+        <div class="text-left">
 
-                <p class="text-light-green font-bold uppercase text-sm lg:text-base mb-4">
-                    Kontakt
-                </p>
-
-                <h1 class="text-4xl lg:text-5xl font-bold">
-                    Kontakt og Bestilling
-                </h1>
-
-            </div>
-
-            <p class="font-serif text-lg lg:text-xl leading-snug">
-                Har du spørgsmål, ønsker du at bestille produkter
-                eller få lavet en personlig kreation?
-                Vi står klar til at hjælpe dig.
+            <p class="text-light-green text-sm font-bold uppercase mb-3">
+                Kontakt
             </p>
+
+            <h1 class="text-white text-3xl md:text-4xl font-bold leading-tight">
+                Kontakt og Bestilling
+            </h1>
 
         </div>
 
-    </section>
+        <p class="font-serif text-white text-base lg:text-lg leading-relaxed">
+            Har du spørgsmål, ønsker du at bestille produkter eller få lavet en personlig kreation? Vi står klar til at hjælpe dig.
+        </p>
+
+    </div>
+
+</section>
 
 
     <!-- Contact and order section -->

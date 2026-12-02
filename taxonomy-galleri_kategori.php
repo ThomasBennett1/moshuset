@@ -1,3 +1,4 @@
+
 <?php get_header(); ?>
 
 <?php
@@ -43,25 +44,25 @@ $gallery_query = new WP_Query([
 
     <!-- Gallery hero -->
     <section
-        class="bg-forest-green bg-cover bg-center text-white px-[8.5%] py-10 lg:py-14"
+        class="bg-forest-green bg-cover bg-center text-white px-[9%] py-7 lg:py-6"
         style="background-image: url('<?php echo esc_url(get_template_directory_uri() . '/assets/images/faq-bg.png'); ?>');"
     >
 
-        <div class="max-w-[1400px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-20 items-center">
+        <div class="max-w-[1400px] mx-auto grid grid-cols-1 lg:grid-cols-2 items-center gap-5 lg:gap-16">
 
-            <div>
+            <div class="text-left">
 
-                <p class="text-light-green font-bold uppercase text-sm lg:text-base mb-4">
+                <p class="text-light-green text-sm font-bold uppercase mb-3">
                     Galleri
                 </p>
 
-                <h1 class="text-4xl lg:text-5xl font-bold">
+                <h1 class="text-white text-3xl md:text-4xl font-bold leading-tight">
                     <?php echo esc_html($category->name); ?>
                 </h1>
 
             </div>
 
-            <p class="font-serif text-lg lg:text-xl leading-snug">
+            <p class="font-serif text-white text-base lg:text-lg leading-relaxed">
                 <?php echo esc_html($description); ?>
             </p>
 
@@ -70,17 +71,18 @@ $gallery_query = new WP_Query([
     </section>
 
 
+
     <!-- Gallery images -->
-    <section class="bg-[#F1ECE5] px-[5%] py-6 lg:py-16">
+<section class="bg-[#F1ECE5] px-[5%] pt-3 pb-6 lg:pt-5 lg:pb-16">
 
         <div class="max-w-[1400px] mx-auto">
 
             <!-- Sticky back to gallery button -->
-            <div class="sticky <?php echo is_admin_bar_showing() ? 'top-[92px] min-[601px]:top-[138px] min-[783px]:top-[124px] lg:top-[148px]' : 'top-[92px] lg:top-[116px]'; ?> z-30 bg-[#F1ECE5] py-4 lg:py-3 mb-3 lg:mb-4">
+            <div class="sticky <?php echo is_admin_bar_showing() ? 'top-[92px] min-[601px]:top-[138px] min-[783px]:top-[124px] lg:top-[125px]' : 'top-[92px] lg:top-[93px]'; ?> z-30 bg-[#F1ECE5] py-4 lg:py-3 mb-3 lg:mb-4">
 
                 <a
                     href="<?php echo esc_url(home_url('/inspiration/')); ?>"
-                    class="inline-flex items-center justify-center gap-2 lg:gap-3 bg-moss-green text-white rounded-lg px-5 lg:px-6 py-3 text-sm font-bold hover:bg-forest-green transition-colors"
+                    class="inline-flex items-center justify-center gap-2 lg:gap-3 bg-moss-green text-white rounded-lg px-5 lg:px-6 py-3 text-sm font-bold hover:bg-light-green hover:text-moss-green transition-colors duration-300"
                 >
 
                     <svg
@@ -266,6 +268,7 @@ $gallery_query = new WP_Query([
                 stroke="currentColor"
                 stroke-width="2"
                 stroke-linecap="round"
+                stroke-linejoin="round"
             >
                 <path d="m15 18-6-6 6-6"/>
             </svg>
@@ -297,6 +300,7 @@ $gallery_query = new WP_Query([
                 stroke="currentColor"
                 stroke-width="2"
                 stroke-linecap="round"
+                stroke-linejoin="round"
             >
                 <path d="m9 18 6-6-6-6"/>
             </svg>
@@ -314,4 +318,4 @@ $gallery_query = new WP_Query([
 
 </main>
 
-<?php get_footer(); ?> 
+<?php get_footer(); ?>

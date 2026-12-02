@@ -23,42 +23,42 @@ function moshuset_category_url($slug) {
 
 <main>
 
-    <!-- Products hero -->
-    <section
-        class="bg-forest-green bg-cover bg-center px-[7%] py-7 lg:py-8"
-        style="background-image: url('<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/faq-bg.png');"
-    >
+   <!-- Products hero -->
+<section
+    class="bg-forest-green bg-cover bg-center px-[9%] py-7 lg:py-6"
+    style="background-image: url('<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/faq-bg.png');"
+>
 
-        <div class="grid grid-cols-1 lg:grid-cols-2 items-center gap-5 lg:gap-16">
+    <div class="max-w-[1400px] mx-auto grid grid-cols-1 lg:grid-cols-2 items-center gap-5 lg:gap-16">
 
-            <!-- Heading -->
-            <div>
+        <!-- Heading -->
+        <div class="text-left">
 
-                <p class="text-light-green text-sm lg:text-base font-bold uppercase mb-3">
-                    Vores produkter
-                </p>
+            <p class="text-light-green text-sm font-bold uppercase mb-3">
+                Vores produkter
+            </p>
 
-                <h1 class="text-white text-4xl md:text-5xl lg:text-5xl font-bold leading-tight">
-                    Skab noget unikt<br>
-                    med <span class="text-light-green">naturen.</span>
-                </h1>
-
-            </div>
-
-            <!-- Description -->
-            <div>
-
-                <p class="font-serif text-white text-lg lg:text-xl leading-relaxed">
-                    Udforsk vores udvalg af præserveret mos, kreative materialer
-                    og unikke dekorationer. Uanset om du vil skabe dit eget projekt
-                    eller finde en færdiglavet løsning, har vi noget for enhver smag.
-                </p>
-
-            </div>
+            <h1 class="text-white text-3xl md:text-4xl font-bold leading-tight">
+                Skab noget unikt<br>
+                med <span class="text-light-green">naturen.</span>
+            </h1>
 
         </div>
 
-    </section>
+        <!-- Description -->
+        <div>
+
+            <p class="font-serif text-white text-base lg:text-lg leading-relaxed">
+                Udforsk vores udvalg af præserveret mos, kreative materialer
+                og unikke dekorationer. Uanset om du vil skabe dit eget projekt
+                eller finde en færdiglavet løsning, har vi noget for enhver smag.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
 
 
     <!-- Product categories -->
@@ -96,7 +96,7 @@ function moshuset_category_url($slug) {
 
                     <a
                         href="<?php echo esc_url(moshuset_category_url('rensdyrmos')); ?>"
-                        class="w-full sm:w-auto bg-moss-green text-white text-center font-semibold rounded-lg px-12 py-4 hover:bg-forest-green transition-colors duration-300"
+                        class="w-full sm:w-auto bg-moss-green text-white text-center font-semibold rounded-lg px-12 py-4 hover:bg-light-green hover:text-moss-green transition-colors duration-300"
                     >
                         Se rensdyrmos →
                     </a>
@@ -139,7 +139,7 @@ function moshuset_category_url($slug) {
 
                     <a
                         href="<?php echo esc_url(moshuset_category_url('ball-mos')); ?>"
-                        class="text-moss-green text-sm lg:text-base font-bold underline underline-offset-4 hover:opacity-70 transition-opacity"
+                        class="inline-block origin-left text-moss-green text-sm lg:text-base font-bold underline underline-offset-4 motion-safe:hover:scale-105 transition-transform duration-300"
                     >
                         Se ball mos →
                     </a>
@@ -176,7 +176,7 @@ function moshuset_category_url($slug) {
 
                     <a
                         href="<?php echo esc_url(moshuset_category_url('flat-mos')); ?>"
-                        class="text-moss-green text-sm lg:text-base font-bold underline underline-offset-4 hover:opacity-70 transition-opacity"
+                        class="inline-block origin-left text-moss-green text-sm lg:text-base font-bold underline underline-offset-4 motion-safe:hover:scale-105 transition-transform duration-300"
                     >
                         Se flat mos →
                     </a>
@@ -214,7 +214,7 @@ function moshuset_category_url($slug) {
 
                     <a
                         href="<?php echo esc_url(moshuset_category_url('andre-ting')); ?>"
-                        class="text-moss-green text-sm lg:text-base font-bold underline underline-offset-4 hover:opacity-70 transition-opacity"
+                        class="inline-block origin-left text-moss-green text-sm lg:text-base font-bold underline underline-offset-4 motion-safe:hover:scale-105 transition-transform duration-300"
                     >
                         Se hvad vi har →
                     </a>
@@ -251,7 +251,7 @@ function moshuset_category_url($slug) {
 
                     <a
                         href="<?php echo esc_url(moshuset_category_url('rammer')); ?>"
-                        class="text-moss-green text-sm lg:text-base font-bold underline underline-offset-4 hover:opacity-70 transition-opacity"
+                        class="inline-block origin-left text-moss-green text-sm lg:text-base font-bold underline underline-offset-4 motion-safe:hover:scale-105 transition-transform duration-300"
                     >
                         Se rammer →
                     </a>
@@ -288,7 +288,7 @@ function moshuset_category_url($slug) {
 
                     <a
                         href="<?php echo esc_url(moshuset_category_url('faerdige-dekorationer')); ?>"
-                        class="text-moss-green text-sm lg:text-base font-bold underline underline-offset-4 hover:opacity-70 transition-opacity"
+                        class="inline-block origin-left text-moss-green text-sm lg:text-base font-bold underline underline-offset-4 motion-safe:hover:scale-105 transition-transform duration-300"
                     >
                         Se færdige dekorationer →
                     </a>
@@ -326,7 +326,7 @@ function moshuset_category_url($slug) {
 
                     <a
                         href="<?php echo esc_url(moshuset_category_url('diy-kits')); ?>"
-                        class="text-moss-green text-sm lg:text-base font-bold underline underline-offset-4 hover:opacity-70 transition-opacity"
+                        class="inline-block origin-left text-moss-green text-sm lg:text-base font-bold underline underline-offset-4 motion-safe:hover:scale-105 transition-transform duration-300"
                     >
                         Se DIY-kits →
                     </a>

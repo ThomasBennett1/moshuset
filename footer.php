@@ -1,3 +1,4 @@
+
 <!-- Footer -->
 <footer class="bg-forest-green px-[7%] py-12 lg:py-14">
 
@@ -25,7 +26,7 @@
             <div class="flex items-center gap-7">
 
                 <!-- Instagram -->
-                <a href="https://www.instagram.com/"
+                <a href="https://www.instagram.com/moshuset5500/"
                    target="_blank"
                    rel="noopener noreferrer"
                    aria-label="Instagram"
@@ -48,7 +49,7 @@
                 </a>
 
                 <!-- Facebook -->
-                <a href="https://www.facebook.com/"
+                <a href="https://www.facebook.com/profile.php?id=100065250241690"
                    target="_blank"
                    rel="noopener noreferrer"
                    aria-label="Facebook"
@@ -156,8 +157,10 @@
 
                 </a>
 
-                <!-- Phone -->
-                <a href="tel:+4512345678"
+                <!-- Facebook contact -->
+                <a href="https://www.facebook.com/profile.php?id=100065250241690"
+                   target="_blank"
+                   rel="noopener noreferrer"
                    class="flex items-center gap-5 hover:text-light-green transition-colors">
 
                     <span class="w-9 h-9 shrink-0 rounded-full bg-light-green text-black flex items-center justify-center">
@@ -168,13 +171,13 @@
                              class="w-5 h-5"
                              aria-hidden="true">
 
-                            <path d="M6.6 2.5 3.4 4a2 2 0 0 0-1 2.2c1.8 7.7 7.7 13.6 15.4 15.4a2 2 0 0 0 2.2-1l1.5-3.2a1.5 1.5 0 0 0-.6-1.9l-4.2-2.4a1.5 1.5 0 0 0-1.8.3l-1.7 1.7a15 15 0 0 1-4.3-4.3l1.7-1.7a1.5 1.5 0 0 0 .3-1.8L8.5 3.1a1.5 1.5 0 0 0-1.9-.6z"/>
+                            <path d="M14 21v-8h3l.5-4H14V7c0-1 .3-2 2-2h2V2.3C17.4 2.1 16.4 2 15 2c-3 0-5 1.8-5 5v2H7v4h3v8z"/>
 
                         </svg>
 
                     </span>
 
-                    +45 12 34 56 78
+                    Facebook – Moshuset
 
                 </a>
 
@@ -285,8 +288,6 @@
 </footer>
 
 <?php wp_footer(); ?>
-
-
 
 </body>
 </html>

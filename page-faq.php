@@ -3,33 +3,35 @@
 <main>
 
     <!-- FAQ hero -->
-    <section class="bg-forest-green bg-cover bg-center px-[8.5%] py-10 lg:py-14"
-        style="background-image: url('<?php echo esc_url(get_template_directory_uri()); ?>/assets/images/faq-bg.png');">
+<section
+    class="bg-forest-green bg-cover bg-center text-white px-[9%] py-7 lg:py-6"
+    style="background-image: url('<?php echo esc_url(get_template_directory_uri() . '/assets/images/faq-bg.png'); ?>');"
+>
 
-        <div class="grid grid-cols-1 lg:grid-cols-2 items-center gap-5 lg:gap-20">
+    <div class="max-w-[1400px] mx-auto grid grid-cols-1 lg:grid-cols-2 items-center gap-5 lg:gap-16">
 
-            <div>
+        <div class="text-left">
 
-                <p class="text-light-green text-lg font-bold uppercase mb-4">
-                    FAQ
-                </p>
-
-                <h1 class="text-white text-4xl lg:text-5xl font-bold">
-                    Ofte stillede spørgsmål
-                </h1>
-
-            </div>
-
-            <p class="font-serif text-white text-xl leading-snug">
-                Her finder du svar på de mest almindelige spørgsmål
-                om vores mos, bestilling, vedligeholdelse og montering.
-                Kan du ikke finde svar på dit spørgsmål, er du altid
-                velkommen til at kontakte os.
+            <p class="text-light-green text-sm font-bold uppercase mb-3">
+                FAQ
             </p>
+
+            <h1 class="text-white text-3xl md:text-4xl font-bold leading-tight">
+                Ofte stillede spørgsmål
+            </h1>
 
         </div>
 
-    </section>
+        <p class="font-serif text-white text-base lg:text-lg leading-relaxed">
+            Her finder du svar på de mest almindelige spørgsmål
+            om vores mos, bestilling, vedligeholdelse og montering.
+            Kan du ikke finde svar på dit spørgsmål, er du altid
+            velkommen til at kontakte os.
+        </p>
+
+    </div>
+
+</section>
 
 
     <!-- FAQ questions -->

@@ -1,3 +1,4 @@
+
 <?php get_header(); ?>
 
 <main>
@@ -116,7 +117,7 @@
 
                     <a
                         href="<?php echo esc_url(home_url('/kontakt/')); ?>"
-                        class="inline-flex items-center justify-center bg-moss-green text-white font-bold uppercase text-sm rounded-full px-8 py-4 hover:bg-forest-green transition-colors"
+                        class="inline-flex items-center justify-center bg-moss-green text-white font-bold uppercase text-sm rounded-full px-8 py-4 hover:bg-light-green hover:text-moss-green transition-colors duration-300"
                     >
                         Kontakt os om workshop →
                     </a>

@@ -573,13 +573,13 @@ $heading = is_singular('produkt') ? 'h1' : 'h2';
             <?php endif; ?>
 
 
-            <!-- Contact button -->
-            <a href="<?php echo esc_url(home_url('/kontakt/')); ?>"
-               class="flex items-center justify-center w-full lg:w-[80%] mx-auto bg-moss-green text-white font-bold text-lg rounded-2xl px-8 py-5 hover:bg-forest-green transition-colors">
+          <!-- Contact button -->
+<a href="<?php echo esc_url(home_url('/kontakt/')); ?>"
+   class="flex items-center justify-center w-full lg:w-[80%] mx-auto bg-moss-green text-white font-bold text-lg rounded-2xl px-8 py-5 hover:bg-light-green hover:text-moss-green transition-colors duration-300">
 
-                Kontakt Moshuset →
+    Kontakt Moshuset →
 
-            </a>
+</a>
 
         </div>
 

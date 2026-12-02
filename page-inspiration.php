@@ -1,34 +1,35 @@
+
 <?php get_header(); ?>
 
 <main>
 
-  <!-- Gallery hero -->
-<section
-    class="bg-forest-green bg-cover bg-center text-white px-[8.5%] py-10 lg:py-14"
-    style="background-image: url('<?php echo esc_url(get_template_directory_uri() . '/assets/images/faq-bg.png'); ?>');"
->
+    <!-- Gallery hero -->
+    <section
+        class="bg-forest-green bg-cover bg-center text-white px-[9%] py-7 lg:py-6"
+        style="background-image: url('<?php echo esc_url(get_template_directory_uri() . '/assets/images/faq-bg.png'); ?>');"
+    >
 
-    <div class="max-w-[1400px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-20 items-center">
+        <div class="max-w-[1400px] mx-auto grid grid-cols-1 lg:grid-cols-2 items-center gap-5 lg:gap-16">
 
-        <div>
+            <div class="text-left">
 
-            <p class="text-light-green font-bold uppercase text-sm lg:text-base mb-4">
-                Galleri
+                <p class="text-light-green text-sm font-bold uppercase mb-3">
+                    Galleri
+                </p>
+
+                <h1 class="text-white text-3xl md:text-4xl font-bold leading-tight">
+                    Bliv inspireret
+                </h1>
+
+            </div>
+
+            <p class="font-serif text-white text-base lg:text-lg leading-relaxed">
+                Gå på opdagelse i kreative idéer med mos. Udforsk vores egne kreationer, kundernes projekter og unikke løsninger, og find inspiration til dit næste projekt.
             </p>
-
-            <h1 class="text-4xl lg:text-5xl font-bold">
-                Bliv inspireret
-            </h1>
 
         </div>
 
-        <p class="font-serif text-lg lg:text-xl leading-snug">
-            Gå på opdagelse i kreative idéer med mos. Udforsk vores egne kreationer, kundernes projekter og unikke løsninger, og find inspiration til dit næste projekt.
-        </p>
-
-    </div>
-
-</section>
+    </section>
 
 
     <!-- Gallery overview -->
@@ -97,8 +98,8 @@
                     : 'bg-[#FAF4ED] text-black';
 
                 $button_classes = $gallery['dark']
-                    ? 'bg-light-green text-moss-green hover:bg-beige'
-                    : 'bg-moss-green text-white hover:bg-forest-green';
+                    ? 'bg-light-green text-moss-green hover:bg-white'
+                    : 'bg-moss-green text-white hover:bg-light-green hover:text-moss-green';
 
             ?>
 
@@ -134,7 +135,7 @@
 
                         <a
                             href="<?php echo esc_url(home_url('/galleri_kategori/' . $gallery['slug'] . '/')); ?>"
-                            class="<?php echo esc_attr($button_classes); ?> flex items-center justify-center gap-2 rounded-lg px-4 py-3 text-sm font-bold transition-colors"
+                            class="<?php echo esc_attr($button_classes); ?> flex items-center justify-center gap-2 rounded-lg px-4 py-3 text-sm font-bold transition-colors duration-300"
                         >
 
                             Se kreationer
