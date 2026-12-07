@@ -359,14 +359,13 @@
                     </span>
 
                     <h3 class="text-light-green text-3xl font-bold">
-                        Lene Madsen
+                    Thomas Jeppesen
                     </h3>
 
                 </div>
 
                 <p class="text-white text-base font-light leading-relaxed">
-                    Fantastisk service og virkelig flotte produkter.
-                    Jeg fik god vejledning til mit projekt, og resultatet blev lige som ønsket.
+                Moshuset har rigtig gode produkter, og jeg har handlet der flere gange. Marlene er rigtig kompetent til at hjælpe med inspiration og sparring. Der er altid kort svartid og hurtig levering. Jeg handler helt sikkert hos Moshuset igen.
                 </p>
 
             </article>
