@@ -25,7 +25,7 @@
         </a>
 
         <!-- Desktop navigation -->
-        <div class="hidden lg:flex items-center gap-7 text-[17px] font-semibold">
+        <div class="hidden lg:flex items-center gap-7 xl:gap-10 2xl:gap-12 text-[17px] font-semibold">
 
             <a href="<?php echo esc_url(home_url('/produkter/')); ?>"
                class="nav-link <?php echo is_page('produkter') ? 'active' : ''; ?>">

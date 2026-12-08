@@ -100,15 +100,15 @@
 
                 </div>
 
-             <!-- Button -->
-<div class="flex justify-center mt-12">
+                <!-- Workshop calendar button -->
+                <div class="flex justify-center mt-12">
 
-<a href="<?php echo esc_url(home_url('/produkter/')); ?>"
-   class="inline-flex items-center justify-center w-full sm:w-72 h-14 bg-forest-green text-white font-semibold text-sm rounded-2xl hover:bg-light-green hover:text-moss-green transition-colors duration-300">
-    UDFORSK PRODUKTER →
-</a>
+                    <a href="<?php echo esc_url(home_url('/workshops/')); ?>"
+                       class="inline-flex items-center justify-center w-full sm:w-72 h-14 bg-forest-green text-white font-semibold text-sm rounded-2xl hover:bg-light-green hover:text-moss-green transition-colors duration-300">
+                        SE WORKSHOPS OG MESSER →
+                    </a>
 
-</div>
+                </div>
 
             </div>
 
@@ -359,38 +359,39 @@
                     </span>
 
                     <h3 class="text-light-green text-3xl font-bold">
-                    Thomas Jeppesen
+                        Thomas Jeppesen
                     </h3>
 
                 </div>
 
                 <p class="text-white text-base font-light leading-relaxed">
-                Moshuset har rigtig gode produkter, og jeg har handlet der flere gange. Marlene er rigtig kompetent til at hjælpe med inspiration og sparring. Der er altid kort svartid og hurtig levering. Jeg handler helt sikkert hos Moshuset igen.
+                    Moshuset har rigtig gode produkter, og jeg har handlet der flere gange. Marlene er rigtig kompetent til at hjælpe med inspiration og sparring. Der er altid kort svartid og hurtig levering. Jeg handler helt sikkert hos Moshuset igen.
                 </p>
 
             </article>
 
-            <!-- Review 3 - Placeholder -->
-            <article class="bg-moss-green rounded-xl p-6 lg:p-8 shrink-0 w-full lg:w-auto snap-center">
+           
+<!-- Review 3 -->
+<article class="bg-moss-green rounded-xl p-6 lg:p-8 shrink-0 w-full lg:w-auto snap-center">
 
-                <div class="flex items-center gap-5 mb-5">
+<div class="flex items-center gap-5 mb-5">
 
-                    <span class="font-serif text-7xl text-light-green leading-none" aria-hidden="true">
-                        “
-                    </span>
+    <span class="font-serif text-7xl text-light-green leading-none" aria-hidden="true">
+        “
+    </span>
 
-                    <h3 class="text-light-green text-3xl font-bold">
-                        Maria Jensen
-                    </h3>
+    <h3 class="text-light-green text-3xl font-bold">
+        Louise Kondrup 
+    </h3>
 
-                </div>
+</div>
 
-                <p class="text-white text-base font-light leading-relaxed">
-                    Et stort udvalg af mos i flotte farver og rigtig god personlig hjælp.
-                    Det var nemt at bestille, og produkterne levede op til mine forventninger.
-                </p>
+<p class="text-white text-base font-light leading-relaxed">
+    Helt igennem fantastisk service! Bestilte en ordre en sen tirsdag aften og allerede torsdag formiddag kunne jeg afhente min ordre. Kan kun anbefale MosHuset til andre.
+</p>
 
-            </article>
+</article>
+
 
         </div>
 
@@ -408,14 +409,14 @@
             <button
                 type="button"
                 class="review-dot p-2 cursor-pointer"
-                aria-label="Vis anmeldelse fra Lene Madsen">
+                aria-label="Vis anmeldelse fra Thomas Jeppesen">
                 <span class="block w-4 h-4 rounded-full bg-white"></span>
             </button>
 
             <button
                 type="button"
                 class="review-dot p-2 cursor-pointer"
-                aria-label="Vis anmeldelse fra Maria Jensen">
+                aria-label="Vis anmeldelse fra Louise Kondrup">
                 <span class="block w-4 h-4 rounded-full bg-white"></span>
             </button>
 

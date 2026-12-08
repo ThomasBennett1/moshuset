@@ -1,3 +1,4 @@
+
 <?php
 
 $reverse = !empty($args['reverse']);
@@ -10,6 +11,13 @@ $storrelser = get_field('storrelser') ?: [];
 $har_vaegtvarianter = get_field('har_vaegtvarianter');
 $pris_100g = get_field('pris_100g');
 $pris_500g = get_field('pris_500g');
+
+// Check if the product is Rensdyrmos
+$er_rensdyrmos = has_term(
+    'rensdyrmos',
+    'produkt_kategori',
+    get_the_ID()
+);
 
 // Check if the product is a finished decoration
 $er_faerdig_dekoration = has_term(
@@ -317,6 +325,15 @@ $heading = is_singular('produkt') ? 'h1' : 'h2';
 
                         </p>
 
+                        <!-- Rensdyrmos quantity discount -->
+                        <?php if ($er_rensdyrmos) : ?>
+
+                            <p class="text-sm lg:text-base mt-2 text-forest-green">
+                                Ved køb af mere end 6 kasser: 110 kr. pr. kasse.
+                            </p>
+
+                        <?php endif; ?>
+
                     </div>
 
                 </div>
@@ -573,13 +590,13 @@ $heading = is_singular('produkt') ? 'h1' : 'h2';
             <?php endif; ?>
 
 
-          <!-- Contact button -->
-<a href="<?php echo esc_url(home_url('/kontakt/')); ?>"
-   class="flex items-center justify-center w-full lg:w-[80%] mx-auto bg-moss-green text-white font-bold text-lg rounded-2xl px-8 py-5 hover:bg-light-green hover:text-moss-green transition-colors duration-300">
+            <!-- Contact button -->
+            <a href="<?php echo esc_url(home_url('/kontakt/')); ?>"
+               class="flex items-center justify-center w-full lg:w-[80%] mx-auto bg-moss-green text-white font-bold text-lg rounded-2xl px-8 py-5 hover:bg-light-green hover:text-moss-green transition-colors duration-300">
 
-    Kontakt Moshuset →
+                Kontakt Moshuset →
 
-</a>
+            </a>
 
         </div>
 

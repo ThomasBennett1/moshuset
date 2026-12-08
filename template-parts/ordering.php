@@ -1,3 +1,4 @@
+
 <section class="bg-[#192215] text-white px-[5%] py-12 lg:py-16">
 
     <!-- Section heading -->
@@ -71,7 +72,7 @@
             </h3>
 
             <p class="text-base font-normal leading-relaxed text-white/90">
-                Skriv til os med dine ønsker, så finder vi den rette løsning.
+                Skriv dine ønsker til os, så finder vi den rette løsning.
             </p>
 
         </div>
