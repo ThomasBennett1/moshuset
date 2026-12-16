@@ -1,4 +1,3 @@
-
 <?php get_header(); ?>
 
 <?php
@@ -71,14 +70,13 @@ $gallery_query = new WP_Query([
     </section>
 
 
-
     <!-- Gallery images -->
-<section class="bg-[#F1ECE5] px-[5%] pt-3 pb-6 lg:pt-5 lg:pb-16">
+    <section class="bg-[#F1ECE5] px-[5%] pt-3 pb-6 lg:pt-5 lg:pb-16">
 
         <div class="max-w-[1400px] mx-auto">
 
             <!-- Sticky back to gallery button -->
-            <div class="sticky <?php echo is_admin_bar_showing() ? 'top-[92px] min-[601px]:top-[138px] min-[783px]:top-[124px] lg:top-[125px]' : 'top-[92px] lg:top-[93px]'; ?> z-30 bg-[#F1ECE5] py-4 lg:py-3 mb-3 lg:mb-4">
+            <div class="sticky <?php echo is_admin_bar_showing() ? 'top-[66px] min-[601px]:top-[112px] md:top-[126px] min-[783px]:top-[112px] lg:top-[125px]' : 'top-[66px] md:top-[80px] lg:top-[93px]'; ?> z-30 bg-[#F1ECE5] pt-5 pb-4 lg:py-3 mb-3 lg:mb-4">
 
                 <a
                     href="<?php echo esc_url(home_url('/inspiration/')); ?>"
